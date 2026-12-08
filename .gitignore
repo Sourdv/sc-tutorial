@@ -1,0 +1,38 @@
+# Data
+*.h5ad
+*.rds
+*.mtx
+*.mtx.gz
+*.tsv
+*.tsv.gz
+*.tar
+*.tar.gz
+data/
+single-cell-tutorial/
+Macosko_cell_cycle_genes.txt
+*.png
+*.json
+scripts/
+
+# Working files
+notebooks/cache/
+notebooks/.ipynb_checkpoints/
+notebooks/*_runA.ipynb
+notebooks/*_runB.ipynb
+notebooks/runB_louvain_final_counts.csv
+notebooks/runB_louvain_final_hash.txt
+*.ipynb.bak
+fix_notebook.py
+fix_notebook_2.py
+*.log
+notes*.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
