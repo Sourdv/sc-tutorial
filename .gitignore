@@ -12,7 +12,6 @@ single-cell-tutorial/
 Macosko_cell_cycle_genes.txt
 *.png
 *.json
-scripts/
 
 # Working files
 notebooks/cache/

@@ -20,6 +20,24 @@ Reproducibility notes for the [Theis Lab single-cell tutorial](https://github.co
 
 Then open http://localhost:8889
 
+## Data
+
+The raw data (~400 MB from GEO) is not included in this repository. Fetch it once:
+
+    bash scripts/download_data.sh
+
+The script downloads GSE92332, keeps only the six Regional samples
+(GSM2836573-578), and places them at:
+
+    data/Haber-et-al_mouse-intestinal-epithelium/GSE92332_RAW/
+
+It also fetches `Macosko_cell_cycle_genes.txt` (from the tutorial commit
+pinned in the Dockerfile) to the repository root. The script is idempotent:
+it skips files that already exist.
+
+If `notebooks/cache/` is present (6 `.h5ad` files), `sc.read(..., cache=True)`
+uses it and the raw files are not re-read.
+
 ## Run on JupyDo
 
 The image is built automatically on push to main and pushed to GHCR:
